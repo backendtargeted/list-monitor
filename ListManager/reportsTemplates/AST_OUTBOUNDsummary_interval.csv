@@ -1,0 +1,20 @@
+"Outbound Summary Interval Report:"
+"|Highcm|"
+"2026-03-27 10:49:47"
+
+"MULTI-CAMPAIGN BREAKDOWN:"
+"CAMPAIGN","TOTAL CALLS","SYSTEM RELEASE CALLS","AGENT RELEASE CALLS","SALE CALLS","DNC CALLS","NO ANSWER PERCENT","DROP PERCENT","AGENT LOGIN TIME(H:M:S)","AGENT PAUSE TIME(H:M:S)"
+"Highcm - Highcm","0","0","0","0","0","0.00%","0.00%","0:00:00","0:00:00"
+"TOTALS       Campaigns:    1","0","0","0","0","0","0.00%","0.00%","0:00:00","0:00:00"
+
+
+"Highcm - Highcm"
+"INTERVAL BREAKDOWN:"
+"INTERVAL","TOTAL CALLS","SYSTEM RELEASE CALLS","AGENT RELEASE CALLS","SALE CALLS","DNC CALLS","NO ANSWER PERCENT","DROP PERCENT","AGENT LOGIN TIME (H:M:S)","AGENT PAUSE TIME(H:M:S)"
+"1200","0","0","0","0","0","0.00%","0.00%","0:00:00","0:00:00"
+"1300","0","0","0","0","0","0.00%","0.00%","0:00:00","0:00:00"
+"1400","0","0","0","0","0","0.00%","0.00%","0:00:00","0:00:00"
+"1500","0","0","0","0","0","0.00%","0.00%","0:00:00","0:00:00"
+"1600","0","0","0","0","0","0.00%","0.00%","0:00:00","0:00:00"
+"1700","0","0","0","0","0","0.00%","0.00%","0:00:00","0:00:00"
+"TOTALS","0","0","0","0","0","0.00%","0.00%","0:00:00","0:00:00"
